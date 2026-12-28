@@ -86,18 +86,18 @@
     "@jest/globals": "^30.5.2",
     "@types/jest": "^30.0.0",
     "@types/node": "^26.6.12",
-    "@typescript-eslint/eslint-plugin": "^8.75.0",
-    "@typescript-eslint/parser": "^8.75.0",
+    "@typescript-eslint/eslint-plugin": "^8.76.0",
+    "@typescript-eslint/parser": "^8.76.0",
     "esbuild": "^0.28.2",
-    "eslint": "^10.16.0",
-    "eslint-plugin-jest": "^29.17.5",
+    "eslint": "^10.17.0",
+    "eslint-plugin-jest": "^29.18.2",
     "eslint-plugin-jsonc": "^3.4.2",
     "eslint-plugin-prettier": "^5.5.7",
     "jest": "^30.5.2",
     "make-coverage-badge": "^1.2.0",
-    "prettier": "^3.10.2",
+    "prettier": "^3.10.3",
     "ts-jest": "^29.4.15",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.75.0"
+    "typescript-eslint": "^8.76.0"
   }
 }
