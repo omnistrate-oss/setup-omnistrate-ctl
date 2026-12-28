@@ -1,0 +1,13 @@
+# CVE-2025-5890 (medium): inefficient regular expression in globEscape of
+# @actions/glob, a transitive dependency of @actions/cache.
+#
+# No fixed version has been released; 0.7.0 is the latest and is affected.
+# Proposed upstream fix: https://github.com/actions/toolkit/pull/2057
+#
+# Low risk here: @actions/glob only calls globEscape on the working directory,
+# home directory or path root, and this action only caches its own install
+# directory.
+#
+# Ignored for 15 days (from 2026-12-28). When it expires, update @actions/glob
+# if a fix is available and remove this entry; otherwise reassess.
+CVE-2025-5890 exp:2027-01-12
